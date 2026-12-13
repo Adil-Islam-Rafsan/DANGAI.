@@ -1,0 +1,32 @@
+[
+  {
+    "id": "edit-001",
+    "title": "Ichigo — The Substitute",
+    "anime": "Bleach",
+    "character": "Ichigo Kurosaki",
+    "category": "Bleach",
+    "thumbnail": "assets/images/ichigo_poster.jpg",
+    "video": "",
+    "description": "Replace the empty video field with your hosted video URL."
+  },
+  {
+    "id": "edit-002",
+    "title": "Rukia — Dance of the Snow",
+    "anime": "Bleach",
+    "character": "Rukia Kuchiki",
+    "category": "Bleach",
+    "thumbnail": "assets/images/rukia.jpg",
+    "video": "",
+    "description": "Add your Rukia edit link here."
+  },
+  {
+    "id": "edit-003",
+    "title": "Beyond the Sunset",
+    "anime": "Bleach",
+    "character": "Ichigo Kurosaki",
+    "category": "Bleach",
+    "thumbnail": "assets/images/ichigo_sunset.jpg",
+    "video": "",
+    "description": "Add your cinematic edit link here."
+  }
+]
